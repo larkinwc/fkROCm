@@ -1,0 +1,10 @@
+build/
+*.o
+*.obj
+*.co
+*.hsaco
+*.so
+*.a
+compile_commands.json
+.cache/
+.vscode/
